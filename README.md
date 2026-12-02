@@ -18,5 +18,3 @@ Each repo fetches its own data, keeps the cleaning code separate from the analys
 ---
 
 MSc Physics (Statistical Physics & Complex Systems) — Shahid Beheshti University, Tehran. Coursework and thesis research completed; degree not conferred (relocation).
-
-📫 fatemehsaghian.at@gmail.com · [LinkedIn](LINKEDIN_URL_HERE)
